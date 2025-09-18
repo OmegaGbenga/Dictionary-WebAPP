@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Dictionary web app</title>
+</head>
+<body>
+  <div class="dictionary-wrapper">
+    <div class="dictionary ">
+      <div class="icons-set">
+        <div class="book-icon">
+          <img src="./assets/images/logo.svg" alt="logo-image" srcset="">
+        </div>
+        <div class="settings-icons">
+          <span class="font-change">
+           <label for="fonts"></label>
+            <select id="fonts" name="fonts" >
+              <option value="serif">Serif</option>
+              <option value="sans-serif">Sans-serif</option>
+              <option value="monospace">Monospace</option>
+            </select>
+          </span>
+          
+          <div class="line-break"></div>
+          <div class="theme-toggle ">
+            <img src="./assets/images/favicon-32x32.png" alt="" srcset="">
+          </div>
+          <img src="./assets/images/icon-moon.svg" alt="" srcset="">
+
+        </div>
+      </div>
+
+      <div class="search-container">
+        <input type="text" class="input-query">
+        <img src="./assets/images/icon-search.svg" alt="" srcset="">
+        <p class="err">please input a word</p>
+      </div>
+
+      <div class="word-wrapper">
+        <div class="word-container">
+          <span class="word-class"><h2></h2></span>
+          <span class="transcription"><p></p></span>
+        </div>
+       <div class="speaker">
+  <audio class="word-audio"></audio>
+  <button class="play-btn">
+    <img src="./assets/images/icon-play.svg" alt="play button">
+  </button>
+</div>
+
+      </div>
+
+      <div class="definitions">
+        <div class="noun-wrapper">
+          <span class="noun"><p></p> <div class="line-div"></div>
+          </span>
+          <p class="meaning"></p>
+
+          <ul class="list-meaning">
+            <li></li>
+            <li></li>
+            <li></li>
+          </ul>
+          <span class="synonym-container"><p class="synonyms"></p> <span><p class="synonym-word"></p></span></span>
+        </div>
+        <div class="verb-wrapper">
+          <span class="verb"><p>verb</p><div class="line-div"></div></span>
+          <p class="verb-meaning">meaning</p>
+
+          <ul class="verb-list">
+            <li></li>
+           
+          </ul>
+          <span> <p class="example"> </p></span>
+
+          <small class="source">source: <a href="www.google.com">google</a> <img src="./assets/images/icon-new-window.svg" alt=""></small>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <script src="Index.js"></script>
+</body>
+</html>

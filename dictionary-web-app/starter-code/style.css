@@ -1,0 +1,265 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.dictionary-wrapper{
+    height: auto;
+    width: auto;
+    box-shadow: 5px 5px 10px grey;
+}
+
+.dictionary{
+    height: 600px;
+    width: 600px;
+    background-color: #fff;
+    padding: 10px;
+
+}
+.dictionary.dark{
+    background-color: black;
+    color: white;
+}
+.dark{
+    color: white;
+     background-color: black;
+}
+.icons-set{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.book-icon, .settings-icons{
+    width: 50%;
+  
+}
+.settings-icons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor: pointer;
+
+}
+.font-change{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.settings-icons img{
+    height: 15px;
+    width: 15px;
+}
+.line-break{
+    height: 30px;
+    width: 1px;
+    background-color: grey;
+}
+.theme-toggle{
+    height: 25px;
+    width: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    background-color: grey;
+}
+.theme-toggle.dark{
+     height: 25px;
+    width: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: flex-end;
+    background-color: purple;
+    justify-content: right;
+}
+/* .theme-toggle.dark img{
+    content: url(./assets/images/logo.svg);
+} */
+
+.theme-toggle img{
+    border-radius: 15px;
+    border: 1px solid black;
+    height: 25px;
+    width: 25px;
+}
+.search-container{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+    background-color:rgb(230, 227, 227);
+    align-items: center;
+    padding: 10px;
+    border-radius: 5px;
+    position: relative;
+}
+.err{
+    font-size: 10px;
+    color: rgb(255, 0, 0);
+    font-style: italic;
+    font-weight: bold;
+    position: absolute;
+    top: 100%;
+    right: 10%;
+    margin-top: 5px;
+    display: none;
+
+}
+.search-container input{
+    border: none;
+    width: 100%;
+     background-color: transparent;
+
+}
+.search-container input:focus{
+    border: none;
+    outline: none;
+}
+.search-container  img{
+    height: 20px;
+    width: 20px;
+   
+}
+.word-wrapper{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+ 
+}
+.speaker button, .speaker img{
+    border: none;
+    background:none;
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+   
+}
+.word-class h2{
+    font-weight: bold;
+    font-family:"inter";
+}
+.transcription{
+    color: purple;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.definitions{
+    display: flex;
+    flex-direction: column;
+    padding: 15px ;
+}
+
+.noun{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+     gap: 5px;
+    
+}
+.verb{
+      display: flex;
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+select{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: url(./assets/images/icon-arrow-down.svg) no-repeat right;
+    background-repeat: no-repeat ;
+    outline: none;
+    border: none;
+    padding: 5px 30px 10px 5px;
+    cursor: pointer;
+    font-weight: 800;
+    font-style:italic;
+}
+select.dark{
+    color: #fff;
+}
+option{
+    font-weight: 800;
+    font-style:italic;
+}
+select:focus{
+    outline: none;
+    border: none;
+}
+.verb p{
+    font-weight: bold;
+    font-style: italic;
+}
+.line-div{
+    display: flex;
+    width: 100%;
+    height: 1px;
+    background-color: gray;
+}
+.noun-wrapper, .verb-wrapper{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    padding: 15px;
+    gap: 5px;
+}
+.noun-wrapper ul{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.noun-wrapper ul li::marker{
+    color: purple;
+}
+.noun p{
+     font-weight:bold;
+    font-style: italic;
+}
+.synonym-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.synonym-word{
+    font-weight:bold;
+    font-style: italic;
+    color: blueviolet;
+}
+.synonyms{
+    color: rgb(146, 141, 141);
+    font-weight: 700;
+    font-style: italic;
+}
+.meaning, .verb-meaning{
+    font-weight: 700;
+}
+.example{
+    font-style: italic;
+    font-size: small;
+    color: gray;
+}
+.source{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
